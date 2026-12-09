@@ -1,0 +1,6 @@
+{
+  "name": "Mumbai Drift — GTA Indian Edition",
+  "description": "Cross-platform 3D open-world Indian city driving and roaming game with auto-rickshaws, Kaali-Peeli taxis, missions, police chases, and a Godot 4.x architecture guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
